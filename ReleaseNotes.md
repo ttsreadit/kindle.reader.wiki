@@ -1,27 +1,28 @@
 ## December 2017 (version 0.1)
 
-Welcome to the December release of 'Kindle Reader'. You will find a few great features hop you will like:
-* ### [Quick access on Kindle Cloud Reader](#Quick_access_on_Kindle_Cloud_Reader)
+Welcome to the December release of 'Kindle Reader'. You will find quite a few great features, hope you will like them:
+* ### [Quick and easy way to listen Kindle books](#Quick_and_easy_way_to_listen_Kindle_books)
 * ### [Kindle Reader Popup window](#Kindle_Reader_Popup_window)
 * ### [Keyboard shortcuts integration](#Keyboard_shortcuts_integration)
 
-### <a name="Quick_access_on_Kindle_Cloud_Reader">Quick access on Kindle Cloud Reader</a>
-1. Use Chrome browser to open Kindle Cloud Reader (https://read.amazon.com)
-1. When the browser loads your Kindle book, 'Kindle Reader' will show a tools box on the left side of page
-1. Hover your mouse over the arrow icon, it will expand the tools box
-1. Click on the 'Play' button to read the book
+### <a name="Quick_and_easy_way_to_listen_Kindle_books">Quick and easy way to listen Kindle books</a>
+1. Open Kindle Cloud Reader (https://read.amazon.com) in your Chrome browser
+1. When your Kindle book is loaded, 'Kindle Reader' shows a tools box on the left side of page
+1. Hover your mouse over the icon, it will expand a tools box automatically
+1. Click on the 'Play' button to read your Kindle book
+1. You can control your listening, such as previous/next page, previous/next sentence
 ![alt change translation language](https://github.com/ttsreadit/kindle.reader/blob/master/images/kiwi.control.box.png)
 
 ### <a name="Kindle_Reader_Popup_window">Kindle Reader Popup window</a>
-1. Launch your Chrome browser, you can see 'Kindle Reader' icon on the right top corner of window
-1. Click on the 'Kindle Reader' icon to open a popup window
+1. Launch your Chrome browser, you can see 'Kindle Reader' extension icon on the top right corner of window
+1. Click on the 'Kindle Reader' icon to open the extension popup window
 1. On the "Library" tab shows your reading history
     1. You can check your reading progress
     1. Remove your book from reading history
     1. Change your book's reading language and voice
 ![alt](https://github.com/ttsreadit/kindle.reader/blob/master/images/wiki.popup.library.png)
 
-1. On the "Settings" tab allows you to configure settings
+1. On the "Settings" tab shows your configuration options
     1. You can select the UI theme
     1. You can change reading volume / speed
     1. You can manage your default reading voice for languages

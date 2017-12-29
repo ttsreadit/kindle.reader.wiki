@@ -13,14 +13,14 @@ Welcome to the December release of 'Kindle Reader'. You will find a few great fe
 ![alt change translation language](https://github.com/ttsreadit/kindle.reader/blob/master/images/kiwi.control.box.png)
 
 ### <a name="Kindle_Reader_Popup_window">Kindle Reader Popup window</a>
-# Launch your Chrome browser, you can see 'Kindle Reader' icon on the right top corner of window
-# Click on the 'Kindle Reader' icon to open a popup window
-# On the "Library" tab shows your reading history
-## You can check your reading progress
-## Remove your book from reading history
-## Change your book's reading language and voice
+1. Launch your Chrome browser, you can see 'Kindle Reader' icon on the right top corner of window
+1. Click on the 'Kindle Reader' icon to open a popup window
+1. On the "Library" tab shows your reading history
+11. You can check your reading progress
+11. Remove your book from reading history
+11. Change your book's reading language and voice
 ![alt](https://github.com/ttsreadit/kindle.reader/blob/master/images/wiki.popup.library.png)
-# On the "Settings" tab allows you to configure settings
+1. On the "Settings" tab allows you to configure settings
 ## You can select the UI theme
 ## You can change reading volume / speed
 ## You can manage your default reading voice for languages

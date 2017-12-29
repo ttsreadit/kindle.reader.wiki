@@ -11,7 +11,7 @@ Welcome to the December release of 'Kindle Reader'. You will find a few great fe
 2. When the browser loads your Kindle book, 'Kindle Reader' will show a tool box on the left side of page
 3. Hover your mouse over the arrow icon, it will expands the tools box
 4. Click on the 'Play' button to read the book
-![alt change translation language](https://github.com/ttsreadit/ttsreadit/blob/master/images/kiwi.control.box.png)
+![alt change translation language](https://github.com/ttsreadit/kindle.reader/blob/master/images/kiwi.control.box.png)
 
 ### <a name="Keyboard_shortcuts_integration">Keyboard shortcuts integration</a>
 For easier access to Read-It!, now you can use the keyboard shortcuts to read article, there are 3 shortcuts, by default:

@@ -16,23 +16,26 @@ Welcome to the December release of 'Kindle Reader'. You will find a few great fe
 ### <a name="Access_the_reading_history">Access the reading history</a>
 1. Launch your Chrome browser, you can see 'Kindle Reader' icon on the right top corner of window
 2. Click on the 'Kindle Reader' icon to open a popup window
-3. On the "Books" tab shows your reading history
+3. On the "Library" tab shows your reading history
 ##. You can check your reading progress
 ##. Remove your book from reading history
 ##. Change your book's reading language and voice
 ![alt](https://github.com/ttsreadit/kindle.reader/blob/master/images/wiki.popup.library.png)
+4. On the "Settings" tab allows you to configure settings
+##. You can select the UI theme
+##. You can change reading volume / speed
+##. You can manage your default reading voice for languages
 
 ### <a name="Keyboard_shortcuts_integration">Keyboard shortcuts integration</a>
-For easier access to Read-It!, now you can use the keyboard shortcuts to read article, there are 3 shortcuts, by default:
-Ctrl+Shift+y: Read Article
-Ctrl+Shift+H: Read Article in Translation
-Ctrl+Shift+U: Stop Reading
+For easier access to 'Kindle Reader', you can use the keyboard shortcuts to read books, there are two shortcuts, by default:
+Ctrl+Shift+A: Start reading your kindle book
+Ctrl+Shift+S: Stop reading book
 To customize the keyboard shortcuts to those commands, follow these steps:
-On the top right of the Chrome branch, locate the 'TTS - Read-It!' icon
+On the top right of the Chrome branch, locate the 'Kindle Reader' icon
 Right click on the icon, and choose "Manage Extensions"
 Scroll the the bottom of the "Extensions" page, locate the "Keyboard shortcuts" link
 Click on "Keyboard shortcuts", then you can modify the shortcuts to those commands  
-![alt keyboard shortcuts](https://github.com/ttsreadit/ttsreadit/blob/master/images/news.keyboard.shortcuts.png)
+![alt keyboard shortcuts](https://github.com/ttsreadit/kindle.reader/blob/master/images/kiwi.popup.shortcuts.png)
 
 ### <a name="Granular_highlighting">Granular highlighing on each sentense</a>
 Optimized the highlighting logic, now Read-It! can highlight each individule sentense in the paragraph instead of the whole paragraph during reading, So you can follow Read-It's reading much easier.  

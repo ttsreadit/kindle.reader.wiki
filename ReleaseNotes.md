@@ -1,0 +1,38 @@
+## December 2017 (version 0.1)
+
+Welcome to the December release of 'Kindle Reader'. You will find a few great features hop you will like:
+* ### [Quick access on Kindle Cloud Reader](#Quick_access_on_Kindle_Cloud_Reader)
+* ### [Access the reading history](#Read_article_in_translation)
+* ### [Control your reading experience](#Read_article_in_translation)
+* ### [Keyboard shortcuts integration](#Keyboard_shortcuts_integration)
+
+### <a name="Quick_access_on_Kindle_Cloud_Reader">Quick access on Kindle Cloud Reader</a>
+1. Click the link below to open a foreign news site:  https://fr.yahoo.com/style/chaussettes-chewbacca-justin-trudeau-font-163000113.html 
+2. When the page is loaded, right click on the page, select "TTS 'Read-It!'" => "Read the article in 'English'..", then you will head the voice is reading the article in English   
+![alt read in english](https://github.com/ttsreadit/ttsreadit/blob/master/images/news_read_in_english.png)
+3. If you prefer the other language for 'Read-It!' to translate, you can open 'Settings' tab and change the translation language that you like   
+![alt change translation language](https://github.com/ttsreadit/ttsreadit/blob/master/images/news_change_translation_language.png)
+
+### <a name="Keyboard_shortcuts_integration">Keyboard shortcuts integration</a>
+For easier access to Read-It!, now you can use the keyboard shortcuts to read article, there are 3 shortcuts, by default:
+Ctrl+Shift+y: Read Article
+Ctrl+Shift+H: Read Article in Translation
+Ctrl+Shift+U: Stop Reading
+To customize the keyboard shortcuts to those commands, follow these steps:
+On the top right of the Chrome branch, locate the 'TTS - Read-It!' icon
+Right click on the icon, and choose "Manage Extensions"
+Scroll the the bottom of the "Extensions" page, locate the "Keyboard shortcuts" link
+Click on "Keyboard shortcuts", then you can modify the shortcuts to those commands  
+![alt keyboard shortcuts](https://github.com/ttsreadit/ttsreadit/blob/master/images/news.keyboard.shortcuts.png)
+
+### <a name="Popup_translation">Read translation quick and easy</a>
+For easier access to translation, now you can use the mouse to select the text on the web page, the Read-It! can displaytranslation popup window automatcially, you can also choose to combine with following control keys on the settings page        
+* None: Display translation when text is selected
+* Ctrl: Display translation when text is selected and combined with Ctrl key
+* Alt: Display translation when text is selected and combined with Alt key
+* Shift: Display translation when text is selected and combined with Shift key  
+![alt](https://github.com/ttsreadit/ttsreadit/blob/master/images/news.popup.translation.png)
+
+### <a name="Granular_highlighting">Granular highlighing on each sentense</a>
+Optimized the highlighting logic, now Read-It! can highlight each individule sentense in the paragraph instead of the whole paragraph during reading, So you can follow Read-It's reading much easier.  
+![alt highlight sentense](https://github.com/ttsreadit/ttsreadit/blob/master/images/news_highlight_sentense.png)

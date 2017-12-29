@@ -6,10 +6,10 @@ Welcome to the December release of 'Kindle Reader'. You will find a few great fe
 * ### [Keyboard shortcuts integration](#Keyboard_shortcuts_integration)
 
 ### <a name="Quick_access_on_Kindle_Cloud_Reader">Quick access on Kindle Cloud Reader</a>
-# Use Chrome browser to open Kindle Cloud Reader (https://read.amazon.com)
-# When the browser loads your Kindle book, 'Kindle Reader' will show a tools box on the left side of page
-# Hover your mouse over the arrow icon, it will expand the tools box
-# Click on the 'Play' button to read the book
+1. Use Chrome browser to open Kindle Cloud Reader (https://read.amazon.com)
+1. When the browser loads your Kindle book, 'Kindle Reader' will show a tools box on the left side of page
+1. Hover your mouse over the arrow icon, it will expand the tools box
+1. Click on the 'Play' button to read the book
 ![alt change translation language](https://github.com/ttsreadit/kindle.reader/blob/master/images/kiwi.control.box.png)
 
 ### <a name="Kindle_Reader_Popup_window">Kindle Reader Popup window</a>

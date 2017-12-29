@@ -20,7 +20,7 @@ Welcome to the December release of 'Kindle Reader'. You will find a few great fe
 ##. You can check your reading progress
 ##. Remove your book from reading history
 ##. Change your book's reading language and voice
-![alt](https://github.com/ttsreadit/kindle.reader/blob/master/images/wiki.popup.library.png.png)
+![alt](https://github.com/ttsreadit/kindle.reader/blob/master/images/wiki.popup.library.png)
 
 ### <a name="Keyboard_shortcuts_integration">Keyboard shortcuts integration</a>
 For easier access to Read-It!, now you can use the keyboard shortcuts to read article, there are 3 shortcuts, by default:

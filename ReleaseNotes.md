@@ -21,17 +21,17 @@ Welcome to the December release of 'Kindle Reader'. You will find a few great fe
     1. Change your book's reading language and voice
 ![alt](https://github.com/ttsreadit/kindle.reader/blob/master/images/wiki.popup.library.png)
 1. On the "Settings" tab allows you to configure settings
-    . You can select the UI theme
-    . You can change reading volume / speed
-    . You can manage your default reading voice for languages
+    1. You can select the UI theme
+    1. You can change reading volume / speed
+    1. You can manage your default reading voice for languages
 
 ### <a name="Keyboard_shortcuts_integration">Keyboard shortcuts integration</a>
 For easier access to 'Kindle Reader', you can use the keyboard shortcuts to read books, there are two shortcuts, by default:
-    . Ctrl+Shift+A: Start reading your kindle book
-    . Ctrl+Shift+S: Stop reading book
+#. Ctrl+Shift+A: Start reading your kindle book
+#. Ctrl+Shift+S: Stop reading book
 To customize the keyboard shortcuts to those commands, follow these steps:
-    . On the top right of the Chrome branch, locate the 'Kindle Reader' icon
-    . Right click on the icon, and choose "Manage Extensions"
-    . Scroll the the bottom of the "Extensions" page, locate the "Keyboard shortcuts" link
-    . Click on "Keyboard shortcuts", then you can modify the shortcuts to those commands  
+1. On the top right of the Chrome branch, locate the 'Kindle Reader' icon
+1. Right click on the icon, and choose "Manage Extensions"
+1. Scroll the the bottom of the "Extensions" page, locate the "Keyboard shortcuts" link
+1. Click on "Keyboard shortcuts", then you can modify the shortcuts to those commands  
 ![alt keyboard shortcuts](https://github.com/ttsreadit/kindle.reader/blob/master/images/kiwi.popup.shortcuts.png)

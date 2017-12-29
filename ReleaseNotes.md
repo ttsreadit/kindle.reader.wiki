@@ -7,11 +7,11 @@ Welcome to the December release of 'Kindle Reader'. You will find a few great fe
 * ### [Keyboard shortcuts integration](#Keyboard_shortcuts_integration)
 
 ### <a name="Quick_access_on_Kindle_Cloud_Reader">Quick access on Kindle Cloud Reader</a>
-1. Click the link below to open a foreign news site:  https://fr.yahoo.com/style/chaussettes-chewbacca-justin-trudeau-font-163000113.html 
-2. When the page is loaded, right click on the page, select "TTS 'Read-It!'" => "Read the article in 'English'..", then you will head the voice is reading the article in English   
-![alt read in english](https://github.com/ttsreadit/ttsreadit/blob/master/images/news_read_in_english.png)
-3. If you prefer the other language for 'Read-It!' to translate, you can open 'Settings' tab and change the translation language that you like   
-![alt change translation language](https://github.com/ttsreadit/ttsreadit/blob/master/images/news_change_translation_language.png)
+1. Click the like to go to Kindle Cloud Reader web site (http://read.amazon.com)
+2. When the browser loads your Kindle book, 'Kindle Reader' will show a tool box on the left side of page
+3. Hover your mouse over the arrow icon, it will expands the tools box
+4. Click on the 'Play' button to read the book
+![alt change translation language](https://github.com/ttsreadit/ttsreadit/blob/master/images/kiwi.control.box.png)
 
 ### <a name="Keyboard_shortcuts_integration">Keyboard shortcuts integration</a>
 For easier access to Read-It!, now you can use the keyboard shortcuts to read article, there are 3 shortcuts, by default:

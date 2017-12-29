@@ -10,7 +10,6 @@ Welcome to the December release of 'Kindle Reader'. You will find a few great fe
 1. When the browser loads your Kindle book, 'Kindle Reader' will show a tools box on the left side of page
 1. Hover your mouse over the arrow icon, it will expand the tools box
 1. Click on the 'Play' button to read the book
-
 ![alt change translation language](https://github.com/ttsreadit/kindle.reader/blob/master/images/kiwi.control.box.png)
 
 ### <a name="Kindle_Reader_Popup_window">Kindle Reader Popup window</a>
@@ -20,14 +19,12 @@ Welcome to the December release of 'Kindle Reader'. You will find a few great fe
     1. You can check your reading progress
     1. Remove your book from reading history
     1. Change your book's reading language and voice
-
 ![alt](https://github.com/ttsreadit/kindle.reader/blob/master/images/wiki.popup.library.png)
 
 1. On the "Settings" tab allows you to configure settings
     1. You can select the UI theme
     1. You can change reading volume / speed
     1. You can manage your default reading voice for languages
-
 ![alt](https://github.com/ttsreadit/kindle.reader/blob/master/images/kiwi.popup.settings.png)
 
 ### <a name="Keyboard_shortcuts_integration">Keyboard shortcuts integration</a>
@@ -39,5 +36,4 @@ To customize the keyboard shortcuts to those commands, follow these steps:
 1. Right click on the icon, and choose "Manage Extensions"
 1. Scroll the the bottom of the "Extensions" page, locate the "Keyboard shortcuts" link
 1. Click on "Keyboard shortcuts", then you can modify the shortcuts to those commands  
-
 ![alt keyboard shortcuts](https://github.com/ttsreadit/kindle.reader/blob/master/images/kiwi.popup.shortcuts.png)

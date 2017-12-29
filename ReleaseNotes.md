@@ -29,8 +29,9 @@ Welcome to the December release of 'Kindle Reader'. You will find a few great fe
 
 ### <a name="Keyboard_shortcuts_integration">Keyboard shortcuts integration</a>
 For easier access to 'Kindle Reader', you can use the keyboard shortcuts to read books, there are two shortcuts, by default:
-#. Ctrl+Shift+A: Start reading your kindle book
-#. Ctrl+Shift+S: Stop reading book
+1. Ctrl+Shift+A: Start reading your kindle book
+1. Ctrl+Shift+S: Stop reading book
+
 To customize the keyboard shortcuts to those commands, follow these steps:
 1. On the top right of the Chrome branch, locate the 'Kindle Reader' icon
 1. Right click on the icon, and choose "Manage Extensions"

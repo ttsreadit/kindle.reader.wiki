@@ -28,7 +28,7 @@ Welcome to the December release of 'Kindle Reader'. You will find a few great fe
     1. You can change reading volume / speed
     1. You can manage your default reading voice for languages
 
-![alt](https://github.com/ttsreadit/kindle.reader/blob/master/images/wiki.popup.settings.png)
+![alt](https://github.com/ttsreadit/kindle.reader/blob/master/images/kiwi.popup.settings.png)
 
 ### <a name="Keyboard_shortcuts_integration">Keyboard shortcuts integration</a>
 For easier access to 'Kindle Reader', you can use the keyboard shortcuts to read books, there are two shortcuts, by default:
